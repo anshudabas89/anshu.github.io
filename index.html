@@ -153,6 +153,61 @@
     <p>I am learning Web Development.</p>
 
     <button>Click Me</button>
+    <!-- Interactive Button -->
+<button id="showMoreBtn" class="interactive-btn">Show More</button>
+
+<!-- Hidden Section -->
+<div id="extraContent" class="hidden-section">
+  <h2>Extra Info</h2>
+  <p>hi cuties welcome back</p>
+  <img src="https://via.placeholder.com/200" alt="Sample Image" />
+  <p>how are you all</p>
+</div>
+
+<!-- CSS (Add in <style> or your CSS file) -->
+<style>
+.interactive-btn {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.interactive-btn:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.hidden-section {
+  display: none; /* Hidden by default */
+  background: #f0f0f0;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+</style>
+
+<!-- JavaScript (Add in <script> section or before </body>) -->
+<script>
+const btn = document.getElementById("showMoreBtn");
+const section = document.getElementById("extraContent");
+
+btn.addEventListener("click", () => {
+  if(section.style.display === "none" || section.style.display === ""){
+    section.style.display = "block";  // Show section
+    btn.textContent = "Hide";         // Change button text
+  } else {
+    section.style.display = "none";   // Hide section
+    btn.textContent = "Show More";    // Reset button text
+  }
+});
+</script>
 
 </body>
 >>>>>>> dfafe5f651a4e1256de36f6db36dcc6928961d03
